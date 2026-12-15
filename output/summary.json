@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T17:26:54.848103+00:00",
-  "total": 282,
+  "generated_at": "2026-12-15T21:40:15.607495+00:00",
+  "total": 29,
   "online": 26,
-  "offline": 256,
-  "online_rate": 0.0922,
-  "average_score": 11.0,
+  "offline": 3,
+  "online_rate": 0.8966,
+  "average_score": 89.43,
   "artifacts": {
     "tvbox": "output/tvbox.json",
     "warehouse": "output/warehouse.json",
