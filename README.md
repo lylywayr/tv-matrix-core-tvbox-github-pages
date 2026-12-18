@@ -107,3 +107,5 @@ python -m tv_matrix.cli rollback
 ## AI 维护指南
 
 面向 Codex 和其他 AI 编码助手的系统架构、数据流和扩展点说明见 `AI_ARCHITECTURE.md`。
+
+English: [README.en.md](README.en.md) · License: [MIT](LICENSE)
