@@ -1,35 +1,22 @@
 {
   "name": "TV-Matrix-Core",
-  "generated_at": "2026-12-20T18:23:49.912619+00:00",
+  "generated_at": "2026-12-23T19:58:33.034817+00:00",
   "sites": [
     {
-      "key": "7070416033424713836",
-      "name": "myhomebox [快]",
+      "key": "8869318385971702763",
+      "name": "freedtv-box [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 100.0,
-        "latency_ms": 10
-      }
-    },
-    {
-      "key": "7597510670191843397",
-      "name": "gaotianliuyun-js [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json",
+      "api": "https://raw.githubusercontent.com/FreeDTV/FreeD/2511407b95ec434cf5d9e65f36aac63141c4a7ba/box.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
         "health_score": 99.99,
-        "latency_ms": 12
+        "latency_ms": 15
       }
     },
     {
-      "key": "5140283850236067573",
+      "key": "4317666460858009240",
       "name": "aliluya1977 [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
@@ -38,24 +25,11 @@
       "filterable": 1,
       "ext": {
         "health_score": 99.99,
-        "latency_ms": 13
+        "latency_ms": 15
       }
     },
     {
-      "key": "5737529260661327974",
-      "name": "tiantaiyx-0 [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/tiantaiyx/tvbox/d97a57c12bc0ac189cda5acfe530394e03d80371/0.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 99.99,
-        "latency_ms": 13
-      }
-    },
-    {
-      "key": "8391953935004107478",
+      "key": "8811806648559115913",
       "name": "yw88075 [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json",
@@ -64,14 +38,14 @@
       "filterable": 1,
       "ext": {
         "health_score": 99.99,
-        "latency_ms": 14
+        "latency_ms": 15
       }
     },
     {
-      "key": "8361000824092363844",
-      "name": "zhanghong1983 [快]",
+      "key": "5604624464460444764",
+      "name": "cnnbgo [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/zhanghong1983/tvboxzy/f8261b0d32e893aa9372fd385f5fb5c421fcdde2/XBPQ.json",
+      "api": "https://raw.githubusercontent.com/cnnbgo/tvbox/f2afa9065deb1c2c2341df2776abdc6b02c5913f/x.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -81,20 +55,7 @@
       }
     },
     {
-      "key": "580642588893497958",
-      "name": "cnnbgo [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/cnnbgo/tvbox/f2afa9065deb1c2c2341df2776abdc6b02c5913f/x.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 99.99,
-        "latency_ms": 26
-      }
-    },
-    {
-      "key": "607317619593647654",
+      "key": "6542984583588554780",
       "name": "mcp2016 [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/mcp2016/TVBox/848272f1eaf98a3e10042681919c2ad2fa92daea/pj.json",
@@ -103,27 +64,53 @@
       "filterable": 1,
       "ext": {
         "health_score": 99.99,
-        "latency_ms": 29
+        "latency_ms": 16
       }
     },
     {
-      "key": "3972985738959595849",
-      "name": "jak0099 [快]",
+      "key": "5503374347802906937",
+      "name": "zhanghong1983 [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json",
+      "api": "https://raw.githubusercontent.com/zhanghong1983/tvboxzy/f8261b0d32e893aa9372fd385f5fb5c421fcdde2/XBPQ.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 99.99,
+        "latency_ms": 17
+      }
+    },
+    {
+      "key": "1562922575160996177",
+      "name": "guot55 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/guot55/yg/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 99.99,
+        "latency_ms": 27
+      }
+    },
+    {
+      "key": "2454605537347780236",
+      "name": "tiantaiyx-0 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/tiantaiyx/tvbox/d97a57c12bc0ac189cda5acfe530394e03d80371/0.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
         "health_score": 99.98,
-        "latency_ms": 31
+        "latency_ms": 42
       }
     },
     {
-      "key": "7704455798902381100",
-      "name": "wlcmc1972 [快]",
+      "key": "6542262984280898458",
+      "name": "myhomebox [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json",
+      "api": "https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -133,23 +120,23 @@
       }
     },
     {
-      "key": "4802056962956460135",
-      "name": "freedtv-box [快]",
+      "key": "4323249183972290621",
+      "name": "wlcmc1972 [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/FreeDTV/FreeD/2511407b95ec434cf5d9e65f36aac63141c4a7ba/box.json",
+      "api": "https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.97,
-        "latency_ms": 52
+        "health_score": 99.98,
+        "latency_ms": 47
       }
     },
     {
-      "key": "645543336320588374",
-      "name": "guot55 [快]",
+      "key": "1687032247598837075",
+      "name": "gaotianliuyun-js [快]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/guot55/yg/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json",
+      "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -159,7 +146,20 @@
       }
     },
     {
-      "key": "8843093329667871321",
+      "key": "5427110227618136433",
+      "name": "jak0099 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 99.97,
+        "latency_ms": 54
+      }
+    },
+    {
+      "key": "8324936010487551354",
       "name": "dxawi.github.io [快]",
       "type": 3,
       "api": "https://dxawi.github.io/0/0.json",
@@ -167,12 +167,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.96,
-        "latency_ms": 81
+        "health_score": 99.97,
+        "latency_ms": 62
       }
     },
     {
-      "key": "734118248117674466",
+      "key": "6862535968917472984",
       "name": "catvod-mj [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json",
@@ -180,12 +180,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.95,
-        "latency_ms": 92
+        "health_score": 99.93,
+        "latency_ms": 135
       }
     },
     {
-      "key": "4510451671666240236",
+      "key": "42502318789606403",
       "name": "www.yingm.cc [快]",
       "type": 3,
       "api": "https://www.yingm.cc/dm/dm.json",
@@ -193,12 +193,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.89,
-        "latency_ms": 227
+        "health_score": 99.88,
+        "latency_ms": 231
       }
     },
     {
-      "key": "7222468564188936708",
+      "key": "2000963404552951843",
       "name": "liu673cn-box [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/liu673cn/box/bac55898bcd4710a46245e37646b48c6a16ef0bd/m.json",
@@ -207,11 +207,11 @@
       "filterable": 1,
       "ext": {
         "health_score": 99.61,
-        "latency_ms": 19
+        "latency_ms": 20
       }
     },
     {
-      "key": "4279560719426051364",
+      "key": "6053681474179416877",
       "name": "yueer59 [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/yueer59/Tvbox/74ee1483b67e73767fe67bf3a2d4d6502c4cafcd/api.json",
@@ -219,12 +219,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.4,
-        "latency_ms": 164
+        "health_score": 99.44,
+        "latency_ms": 98
       }
     },
     {
-      "key": "1659971185597547485",
+      "key": "1034761438933258854",
       "name": "home.jundie.top:81 [快]",
       "type": 3,
       "api": "http://home.jundie.top:81/top98.json",
@@ -232,12 +232,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 98.97,
-        "latency_ms": 233
+        "health_score": 98.98,
+        "latency_ms": 241
       }
     },
     {
-      "key": "3598034908536731325",
+      "key": "4222897071016720612",
       "name": "12586.kstore.space [快]",
       "type": 3,
       "api": "https://12586.kstore.space/123.txt",
@@ -246,11 +246,11 @@
       "filterable": 1,
       "ext": {
         "health_score": 98.96,
-        "latency_ms": 72
+        "latency_ms": 83
       }
     },
     {
-      "key": "4026127071194223902",
+      "key": "6592044932218623368",
       "name": "raw.liucn.cc [快]",
       "type": 3,
       "api": "https://raw.liucn.cc/box/m.json",
@@ -258,12 +258,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 98.13,
-        "latency_ms": 65
+        "health_score": 98.18,
+        "latency_ms": 55
       }
     },
     {
-      "key": "8274584104229621790",
+      "key": "9076667089122047094",
       "name": "home.jundie.top:81 [快]",
       "type": 3,
       "api": "http://home.jundie.top:81/TVBox/yosakoi.json",
@@ -271,25 +271,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 97.58,
-        "latency_ms": 239
+        "health_score": 97.61,
+        "latency_ms": 240
       }
     },
     {
-      "key": "8650857300504986616",
-      "name": "gh-proxy.com [快]",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 97.11,
-        "latency_ms": 103
-      }
-    },
-    {
-      "key": "3641503524552858244",
+      "key": "4231529819125890132",
       "name": "liu673cn.github.io [快]",
       "type": 3,
       "api": "https://liu673cn.github.io/box/m.json",
@@ -297,8 +284,21 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 97.08,
-        "latency_ms": 107
+        "health_score": 97.14,
+        "latency_ms": 75
+      }
+    },
+    {
+      "key": "4830792357509660518",
+      "name": "gh-proxy.com [快]",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 97.13,
+        "latency_ms": 134
       }
     }
   ]
