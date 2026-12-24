@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T19:58:06.687556+00:00",
-  "total": 5,
-  "online": 5,
-  "offline": 0,
-  "online_rate": 1.0,
-  "average_score": 99.87,
+  "generated_at": "2026-12-24T19:59:12.147836+00:00",
+  "total": 27,
+  "online": 23,
+  "offline": 4,
+  "online_rate": 0.8519,
+  "average_score": 87.29,
   "artifacts": {
     "tvbox": "output/tvbox.json",
     "warehouse": "output/warehouse.json",
@@ -13,7 +13,7 @@
     "m3u": "output/live.m3u",
     "adult_m3u": "output/adult-live.m3u",
     "summary": "output/summary.json",
-    "selected": "5",
-    "adult_selected": "0"
+    "selected": "20",
+    "adult_selected": "3"
   }
 }

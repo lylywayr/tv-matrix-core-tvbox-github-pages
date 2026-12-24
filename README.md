@@ -3,8 +3,8 @@
 全自动影视仓线路聚合与健康度验证系统。系统默认以自动发现为主、手动配置为辅：会从 GitHub 公共代码搜索和用户配置的公开聚合页中搜集候选线路，验证后只发布评分较优的一小批结果，避免 GitHub Actions 运行时间过长。
 
 ![线路总数](https://img.shields.io/badge/total-27-blue)
-![在线率](https://img.shields.io/badge/online_rate-96.30%-brightgreen)
-![最后更新](https://img.shields.io/badge/updated-2026--12--23T19:58:33.034817+00:00-lightgrey)
+![在线率](https://img.shields.io/badge/online_rate-85.19%-brightgreen)
+![最后更新](https://img.shields.io/badge/updated-2026--12--24T19:59:12.147836+00:00-lightgrey)
 
 ## 快速引用
 
@@ -15,21 +15,21 @@
 - M3U: `https://lylywayr.github.io/tv-matrix-core-tvbox-github-pages/output/live.m3u`
 - 18+ M3U: `https://lylywayr.github.io/tv-matrix-core-tvbox-github-pages/output/adult-live.m3u`
 - 全部可用清单: `https://lylywayr.github.io/tv-matrix-core-tvbox-github-pages/output/all-lines.json`
-- 本次精选发布数量: `23`
+- 本次精选发布数量: `20`
 - 本次18+精选发布数量: `3`
 
 ## 当前状态
 
 - 已验证候选数: 27
-- 在线候选数: 26
-- 离线候选数: 1
-- 平均健康分: 95.8
+- 在线候选数: 23
+- 离线候选数: 4
+- 平均健康分: 87.29
 
 ## 近期在线率趋势
 
 ```text
-██▇█████▁▁▇█▇█▅▇▁▃▇█
-86% 90% 53% 79% 10% 32% 86% 96%
+▇█████▁▁▇█▇█▅▇▁▃▇█▇▇
+53% 79% 10% 32% 86% 96% 86% 85%
 ```
 
 ## 本次普通可用线路
@@ -38,42 +38,39 @@
 | --- | --- | ---: | ---: | --- |
 | www.seedhub.cc | 快 | 99.99 | 14ms | `https://www.seedhub.cc` |
 | GitHub tvbox.json | 快 | 99.99 | 15ms | `https://raw.githubusercontent.com/phoenix7750/iptv/b5321a52539e837847f1e2c96578482dd3bf7915/tvbox.json` |
-| freedtv-box | 快 | 99.99 | 15ms | `https://raw.githubusercontent.com/FreeDTV/FreeD/2511407b95ec434cf5d9e65f36aac63141c4a7ba/box.json` |
-| aliluya1977 | 快 | 99.99 | 15ms | `https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json` |
-| yw88075 | 快 | 99.99 | 15ms | `https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json` |
-| cnnbgo | 快 | 99.99 | 16ms | `https://raw.githubusercontent.com/cnnbgo/tvbox/f2afa9065deb1c2c2341df2776abdc6b02c5913f/x.json` |
-| mcp2016 | 快 | 99.99 | 16ms | `https://raw.githubusercontent.com/mcp2016/TVBox/848272f1eaf98a3e10042681919c2ad2fa92daea/pj.json` |
-| zhanghong1983 | 快 | 99.99 | 17ms | `https://raw.githubusercontent.com/zhanghong1983/tvboxzy/f8261b0d32e893aa9372fd385f5fb5c421fcdde2/XBPQ.json` |
-| guot55 | 快 | 99.99 | 27ms | `https://raw.githubusercontent.com/guot55/yg/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json` |
+| freedtv-box | 快 | 99.99 | 18ms | `https://raw.githubusercontent.com/FreeDTV/FreeD/2511407b95ec434cf5d9e65f36aac63141c4a7ba/box.json` |
+| zhanghong1983 | 快 | 99.99 | 20ms | `https://raw.githubusercontent.com/zhanghong1983/tvboxzy/f8261b0d32e893aa9372fd385f5fb5c421fcdde2/XBPQ.json` |
+| gaotianliuyun-js | 快 | 99.99 | 22ms | `https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json` |
+| guot55 | 快 | 99.99 | 23ms | `https://raw.githubusercontent.com/guot55/yg/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json` |
+| myhomebox | 快 | 99.99 | 23ms | `https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json` |
+| mcp2016 | 快 | 99.99 | 24ms | `https://raw.githubusercontent.com/mcp2016/TVBox/848272f1eaf98a3e10042681919c2ad2fa92daea/pj.json` |
+| wlcmc1972 | 快 | 99.99 | 24ms | `https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json` |
+| tiantaiyx-0 | 快 | 99.99 | 25ms | `https://raw.githubusercontent.com/tiantaiyx/tvbox/d97a57c12bc0ac189cda5acfe530394e03d80371/0.json` |
+| aliluya1977 | 快 | 99.98 | 32ms | `https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json` |
+| cnnbgo | 快 | 99.98 | 33ms | `https://raw.githubusercontent.com/cnnbgo/tvbox/f2afa9065deb1c2c2341df2776abdc6b02c5913f/x.json` |
 | m3u.ibert.me | 快 | 99.98 | 34ms | `https://m3u.ibert.me/txt/fmml_ipv6.txt` |
-| tiantaiyx-0 | 快 | 99.98 | 42ms | `https://raw.githubusercontent.com/tiantaiyx/tvbox/d97a57c12bc0ac189cda5acfe530394e03d80371/0.json` |
-| myhomebox | 快 | 99.98 | 46ms | `https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json` |
-| wlcmc1972 | 快 | 99.98 | 47ms | `https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json` |
-| gaotianliuyun-js | 快 | 99.97 | 53ms | `https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json` |
-| jak0099 | 快 | 99.97 | 54ms | `https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json` |
-| dxawi.github.io | 快 | 99.97 | 62ms | `https://dxawi.github.io/0/0.json` |
+| jak0099 | 快 | 99.98 | 34ms | `https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json` |
+| yw88075 | 快 | 99.98 | 35ms | `https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json` |
 | www.xb6v.com | 快 | 99.95 | 96ms | `https://www.xb6v.com` |
-| catvod-mj | 快 | 99.93 | 135ms | `https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json` |
+| catvod-mj | 快 | 99.95 | 98ms | `https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json` |
 | tvbox.catvod.com | 快 | 99.93 | 138ms | `https://tvbox.catvod.com/js/bili.js` |
 | tvbox.catvod.com | 快 | 99.93 | 140ms | `https://tvbox.catvod.com/js/aqy.js` |
 | www.xb6v.com | 快 | 99.93 | 142ms | `http://www.xb6v.com` |
-| www.yingm.cc | 快 | 99.88 | 231ms | `https://www.yingm.cc/dm/dm.json` |
+| www.yingm.cc | 快 | 99.89 | 213ms | `https://www.yingm.cc/dm/dm.json` |
 | jihulab.com | 快 | 99.8 | 395ms | `https://jihulab.com/z-blog/xh2/-/raw/main/t3.json` |
 | jihulab.com | 快 | 99.8 | 407ms | `https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc.json` |
 | jihulab.com | 快 | 99.76 | 476ms | `https://jihulab.com/tvbox4431737/tvbox/-/raw/main/tv.json?ref_type=heads&amp;inline=false` |
 | www.ywsj.cf | 快 | 99.72 | 561ms | `https://www.ywsj.cf/upload/2023/10/yyzq4k.json` |
 | jihulab.com | 快 | 99.69 | 613ms | `https://jihulab.com/Liangmyjj/tvboxx/-/raw/main/yinzuo2.json?inline=false` |
-| liu673cn-box | 快 | 99.61 | 20ms | `https://raw.githubusercontent.com/liu673cn/box/bac55898bcd4710a46245e37646b48c6a16ef0bd/m.json` |
+| liu673cn-box | 快 | 99.6 | 56ms | `https://raw.githubusercontent.com/liu673cn/box/bac55898bcd4710a46245e37646b48c6a16ef0bd/m.json` |
 | tvbox.catvod.com | 快 | 99.48 | 46ms | `https://tvbox.catvod.com/js/tx.js` |
-| yueer59 | 快 | 99.44 | 98ms | `https://raw.githubusercontent.com/yueer59/Tvbox/74ee1483b67e73767fe67bf3a2d4d6502c4cafcd/api.json` |
+| yueer59 | 快 | 99.44 | 116ms | `https://raw.githubusercontent.com/yueer59/Tvbox/74ee1483b67e73767fe67bf3a2d4d6502c4cafcd/api.json` |
 | tvbox.catvod.com | 快 | 98.98 | 46ms | `https://tvbox.catvod.com/js/mgtv.js` |
-| home.jundie.top:81 | 快 | 98.98 | 241ms | `http://home.jundie.top:81/top98.json` |
-| 12586.kstore.space | 快 | 98.96 | 83ms | `https://12586.kstore.space/123.txt` |
+| 12586.kstore.space | 快 | 98.96 | 89ms | `https://12586.kstore.space/123.txt` |
 | tvbox.catvod.com | 快 | 98.47 | 51ms | `https://tvbox.catvod.com/js/yk.js` |
-| raw.liucn.cc | 快 | 98.18 | 55ms | `https://raw.liucn.cc/box/m.json` |
-| home.jundie.top:81 | 快 | 97.61 | 240ms | `http://home.jundie.top:81/TVBox/yosakoi.json` |
-| liu673cn.github.io | 快 | 97.14 | 75ms | `https://liu673cn.github.io/box/m.json` |
-| gh-proxy.com | 快 | 97.13 | 134ms | `https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json` |
+| raw.liucn.cc | 快 | 98.19 | 81ms | `https://raw.liucn.cc/box/m.json` |
+| liu673cn.github.io | 快 | 97.22 | 92ms | `https://liu673cn.github.io/box/m.json` |
+| gh-proxy.com | 快 | 97.19 | 97ms | `https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json` |
 | tvbox.catvod.com | 快 | 96.98 | 50ms | `https://tvbox.catvod.com/js/ik.js` |
 | tvbox.catvod.com | 快 | 96.48 | 47ms | `https://tvbox.catvod.com/js/sg.js` |
 | tvbox.catvod.com | 快 | 96.45 | 92ms | `https://tvbox.catvod.com/js/drpy2.min.js` |
@@ -82,11 +79,11 @@
 
 | 名称 | 标签 | 健康分 | 延迟 | 线路链接 |
 | --- | --- | ---: | ---: | --- |
-| skyyaman18 | 快 | 99.95 | 97ms | `https://raw.githubusercontent.com/skyyaman/skyyaman.github.io/4ae60a8a2ccfe0444dea962d5ddb2f326fc640ed/s18.json` |
-| tvbox18 | 快 | 99.95 | 105ms | `https://raw.githubusercontent.com/qirenzhidao/tvbox18/86e1e39338ae41fcbceb9d0d3896a7618ced6cd6/tv.json` |
+| tvbox18 | 快 | 99.95 | 93ms | `https://raw.githubusercontent.com/qirenzhidao/tvbox18/86e1e39338ae41fcbceb9d0d3896a7618ced6cd6/tv.json` |
+| skyyaman18 | 快 | 99.95 | 100ms | `https://raw.githubusercontent.com/skyyaman/skyyaman.github.io/4ae60a8a2ccfe0444dea962d5ddb2f326fc640ed/s18.json` |
 | jihulab.com | 快 | 99.81 | 373ms | `https://jihulab.com/zhulr7765/tvbox/-/raw/main/tv.txt?ref_type=heads` |
 | jihulab.com | 快 | 99.43 | 1139ms | `https://jihulab.com/xz101522/tvbox/-/raw/main/live.txt?ref_type=heads&amp;inline=false` |
-| davidlee6628 | 快 | 96.46 | 80ms | `https://raw.githubusercontent.com/davidlee6628/ssr/e510212c6f9ac2fa918679ea90ef04b29501c9b4/tt.json` |
+| davidlee6628 | 快 | 96.47 | 65ms | `https://raw.githubusercontent.com/davidlee6628/ssr/e510212c6f9ac2fa918679ea90ef04b29501c9b4/tt.json` |
 
 ## 自动与手动来源
 
