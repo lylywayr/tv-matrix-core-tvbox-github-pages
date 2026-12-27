@@ -1,22 +1,9 @@
 {
   "name": "TV-Matrix-Core",
-  "generated_at": "2026-12-24T19:58:44.897385+00:00",
+  "generated_at": "2026-12-27T08:49:16.115541+00:00",
   "sites": [
     {
-      "key": "1668606357270990411",
-      "name": "yw88075 [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 99.99,
-        "latency_ms": 27
-      }
-    },
-    {
-      "key": "1709937976956779883",
+      "key": "705263213149098357",
       "name": "gaotianliuyun-js [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/8213bb046f4dce746b5f2ddcddb13a336d0b0d60/js.json",
@@ -24,12 +11,25 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.99,
-        "latency_ms": 29
+        "health_score": 100.0,
+        "latency_ms": 8
       }
     },
     {
-      "key": "7781198876029135703",
+      "key": "519129571698485459",
+      "name": "yw88075 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 100.0,
+        "latency_ms": 10
+      }
+    },
+    {
+      "key": "5678590921657712747",
       "name": "myhomebox [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json",
@@ -37,12 +37,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.98,
-        "latency_ms": 32
+        "health_score": 99.99,
+        "latency_ms": 11
       }
     },
     {
-      "key": "4890684195357450797",
+      "key": "2461621759875782689",
       "name": "www.yingm.cc [快]",
       "type": 3,
       "api": "https://www.yingm.cc/dm/dm.json",
@@ -50,12 +50,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.9,
-        "latency_ms": 192
+        "health_score": 99.77,
+        "latency_ms": 463
       }
     },
     {
-      "key": "1110103953981041618",
+      "key": "8860626962488404207",
       "name": "12586.kstore.space [快]",
       "type": 3,
       "api": "https://12586.kstore.space/123.txt",
@@ -63,12 +63,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 98.96,
-        "latency_ms": 75
+        "health_score": 98.97,
+        "latency_ms": 66
       }
     },
     {
-      "key": "742101337259376934",
+      "key": "3118317044416029363",
       "name": "gh-proxy.com [快]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
@@ -76,8 +76,21 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 97.22,
-        "latency_ms": 43
+        "health_score": 97.26,
+        "latency_ms": 31
+      }
+    },
+    {
+      "key": "6756986770830032508",
+      "name": "home.jundie.top:81 [稳定]",
+      "type": 3,
+      "api": "http://home.jundie.top:81/TVBox/yosakoi.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 82.23,
+        "latency_ms": 223
       }
     }
   ]
