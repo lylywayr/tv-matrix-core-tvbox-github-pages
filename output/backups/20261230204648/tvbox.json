@@ -1,35 +1,9 @@
 {
   "name": "TV-Matrix-Core",
-  "generated_at": "2026-12-29T09:33:52.736752+00:00",
+  "generated_at": "2026-12-30T20:46:48.960875+00:00",
   "sites": [
     {
-      "key": "3527543272308195358",
-      "name": "jak0099 [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 99.99,
-        "latency_ms": 13
-      }
-    },
-    {
-      "key": "7561482415316310706",
-      "name": "aliluya1977 [快]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "health_score": 99.98,
-        "latency_ms": 36
-      }
-    },
-    {
-      "key": "515901588210452710",
+      "key": "3013688602715383381",
       "name": "wlcmc1972 [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json",
@@ -37,12 +11,38 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.98,
-        "latency_ms": 36
+        "health_score": 99.99,
+        "latency_ms": 15
       }
     },
     {
-      "key": "461010251328021346",
+      "key": "4219344527017810412",
+      "name": "aliluya1977 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 99.96,
+        "latency_ms": 88
+      }
+    },
+    {
+      "key": "7936143341950490951",
+      "name": "jak0099 [快]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "health_score": 99.95,
+        "latency_ms": 95
+      }
+    },
+    {
+      "key": "1723869986633079580",
       "name": "catvod-mj [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json",
@@ -50,12 +50,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.94,
-        "latency_ms": 114
+        "health_score": 99.93,
+        "latency_ms": 132
       }
     },
     {
-      "key": "8885180661478358335",
+      "key": "3782493607287836118",
       "name": "liu673cn-box [快]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/liu673cn/box/bac55898bcd4710a46245e37646b48c6a16ef0bd/m.json",
@@ -63,12 +63,12 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "health_score": 99.63,
+        "health_score": 99.64,
         "latency_ms": 2
       }
     },
     {
-      "key": "3109545425555768548",
+      "key": "1863356124774823971",
       "name": "raw.liucn.cc [快]",
       "type": 3,
       "api": "https://raw.liucn.cc/box/m.json",
@@ -77,7 +77,7 @@
       "filterable": 1,
       "ext": {
         "health_score": 98.25,
-        "latency_ms": 40
+        "latency_ms": 93
       }
     }
   ]

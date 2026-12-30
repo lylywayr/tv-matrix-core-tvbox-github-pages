@@ -806,11 +806,22 @@
           "http_status": 200,
           "valid_item_count": 149,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.288698+00:00",
+          "ok": true,
+          "elapsed_ms": 10,
+          "content_quality": 1.0,
+          "score": 99.52,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 149,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.382242+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.288698+00:00"
     },
     "https://api.likepoems.com/img/bing": {
       "name": "api.likepoems.com",
@@ -7182,11 +7193,22 @@
           "http_status": 200,
           "valid_item_count": 53,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297658+00:00",
+          "ok": true,
+          "elapsed_ms": 12,
+          "content_quality": 1.0,
+          "score": 99.99,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 53,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376998+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297658+00:00"
     },
     "https://fm.t4tv.hz.cz/jar/custom_spider.jar;md5;55c157414346e3ff571baad0a223bf15": {
       "name": "fm.t4tv.hz.cz",
@@ -12113,11 +12135,33 @@
           "http_status": 200,
           "valid_item_count": 8,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:36.155233+00:00",
+          "ok": true,
+          "elapsed_ms": 103,
+          "content_quality": 0.8,
+          "score": 98.95,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 8,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.925647+00:00",
+          "ok": true,
+          "elapsed_ms": 103,
+          "content_quality": 0.8,
+          "score": 98.95,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 8,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:17.018862+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.925647+00:00"
     },
     "http://www.饭太硬.com/tv": {
       "name": "www.饭太硬.com",
@@ -13396,11 +13440,33 @@
           "http_status": 200,
           "valid_item_count": 60,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:35.352865+00:00",
+          "ok": true,
+          "elapsed_ms": 122,
+          "content_quality": 1.0,
+          "score": 97.35,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 60,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.377952+00:00",
+          "ok": true,
+          "elapsed_ms": 26,
+          "content_quality": 1.0,
+          "score": 97.43,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 60,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.475970+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.377952+00:00"
     },
     "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json": {
       "name": "agit.ai",
@@ -15248,11 +15314,33 @@
           "http_status": 200,
           "valid_item_count": 46,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:36.261217+00:00",
+          "ok": true,
+          "elapsed_ms": 255,
+          "content_quality": 1.0,
+          "score": 99.87,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 46,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:34.278632+00:00",
+          "ok": true,
+          "elapsed_ms": 260,
+          "content_quality": 1.0,
+          "score": 99.87,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 46,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:17.359295+00:00"
+      "last_checked_at": "2026-12-30T20:47:34.278632+00:00"
     },
     "https://ghproxy.com/raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/tvbox.json": {
       "name": "ghproxy.com",
@@ -16291,11 +16379,33 @@
           "http_status": 200,
           "valid_item_count": 112,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:36.187916+00:00",
+          "ok": true,
+          "elapsed_ms": 261,
+          "content_quality": 1.0,
+          "score": 97.34,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 112,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:34.226412+00:00",
+          "ok": true,
+          "elapsed_ms": 262,
+          "content_quality": 1.0,
+          "score": 97.37,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 112,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:17.316374+00:00"
+      "last_checked_at": "2026-12-30T20:47:34.226412+00:00"
     },
     "https://agit.ai/n/b/raw/branch/a/b/c.json&nbsp": {
       "name": "agit.ai",
@@ -23617,11 +23727,22 @@
           "http_status": 200,
           "valid_item_count": 264,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.393098+00:00",
+          "ok": true,
+          "elapsed_ms": 23,
+          "content_quality": 1.0,
+          "score": 98.28,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 264,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.491273+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.393098+00:00"
     },
     "http://home.jundie.top:81/top98.json": {
       "name": "home.jundie.top:81",
@@ -24540,11 +24661,22 @@
           "http_status": 200,
           "valid_item_count": 40,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:34.232495+00:00",
+          "ok": true,
+          "elapsed_ms": 265,
+          "content_quality": 1.0,
+          "score": 83.18,
+          "label": "稳定",
+          "http_status": 200,
+          "valid_item_count": 40,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:17.307115+00:00"
+      "last_checked_at": "2026-12-30T20:47:34.232495+00:00"
     },
     "https://dxawi.github.io/0/0.json": {
       "name": "dxawi.github.io",
@@ -25375,11 +25507,22 @@
           "http_status": 404,
           "valid_item_count": 0,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.292579+00:00",
+          "ok": false,
+          "elapsed_ms": 9,
+          "content_quality": 0.0,
+          "score": 12.15,
+          "label": "离线",
+          "http_status": 404,
+          "valid_item_count": 0,
+          "adult": false
         }
       ],
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376236+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.292579+00:00"
     },
     "http://101.34.67.237/config/3": {
       "name": "101.34.67.237",
@@ -29493,11 +29636,22 @@
           "http_status": 200,
           "valid_item_count": 264,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.417325+00:00",
+          "ok": true,
+          "elapsed_ms": 48,
+          "content_quality": 1.0,
+          "score": 97.36,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 264,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.511847+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.417325+00:00"
     },
     "http://饭太硬.ga": {
       "name": "饭太硬.ga",
@@ -33282,11 +33436,33 @@
           "http_status": 200,
           "valid_item_count": 312,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:35.185121+00:00",
+          "ok": true,
+          "elapsed_ms": 9,
+          "content_quality": 1.0,
+          "score": 100.0,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 312,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297693+00:00",
+          "ok": true,
+          "elapsed_ms": 26,
+          "content_quality": 1.0,
+          "score": 99.99,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 312,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379452+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297693+00:00"
     },
     "http://epg.112114.xyz/?ch={name}&date={date}": {
       "name": "epg.112114.xyz",
@@ -39153,11 +39329,22 @@
           "http_status": 200,
           "valid_item_count": 264,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.290150+00:00",
+          "ok": true,
+          "elapsed_ms": 15,
+          "content_quality": 1.0,
+          "score": 99.63,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 264,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376941+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.290150+00:00"
     },
     "https://以下内容为互联网收集，只为自用。": {
       "name": "以下内容为互联网收集，只为自用。",
@@ -47459,11 +47646,22 @@
           "http_status": 200,
           "valid_item_count": 115,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.292941+00:00",
+          "ok": true,
+          "elapsed_ms": 57,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 115,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376678+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.292941+00:00"
     },
     "https://do=live&type=txt&ext=aHR0cHM6Ly9naXRlYS5jb20vYnJlYWRteXRoL3R2L3Jhdy9icmFuY2gvbWFpbi9saXZlL2h1eWEudHh0": {
       "name": "do=live&type=txt&ext=aHR0cHM6Ly9naXRlYS5jb20vYnJlYWRteXRoL3R2L3Jhdy9icmFuY2gvbWFpbi9saXZlL2h1eWEudHh0",
@@ -52549,11 +52747,22 @@
           "http_status": 200,
           "valid_item_count": 120,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.292904+00:00",
+          "ok": true,
+          "elapsed_ms": 24,
+          "content_quality": 1.0,
+          "score": 99.99,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 120,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379495+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.292904+00:00"
     },
     "https://raw.githubusercontent.com/aliluya1977/TVBox/35b1b50ee77ee4e422fc2b9cb83ac0668016305e/xm.json": {
       "name": "aliluya1977",
@@ -53604,11 +53813,22 @@
           "http_status": 200,
           "valid_item_count": 35,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297056+00:00",
+          "ok": true,
+          "elapsed_ms": 75,
+          "content_quality": 1.0,
+          "score": 99.96,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 35,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.382214+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297056+00:00"
     },
     "https://raw.githubusercontent.com/yw88075/tvbox/5df857abc263fda3c3e6cb1c285229f4d5e02230/yw.json": {
       "name": "yw88075",
@@ -54527,11 +54747,33 @@
           "http_status": 200,
           "valid_item_count": 177,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:35.184964+00:00",
+          "ok": true,
+          "elapsed_ms": 6,
+          "content_quality": 1.0,
+          "score": 100.0,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 177,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.296497+00:00",
+          "ok": true,
+          "elapsed_ms": 55,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 177,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.378280+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.296497+00:00"
     },
     "https://raw.githubusercontent.com/davidlee6628/ssr/e510212c6f9ac2fa918679ea90ef04b29501c9b4/tt.json": {
       "name": "davidlee6628",
@@ -55395,11 +55637,22 @@
           "http_status": 200,
           "valid_item_count": 3,
           "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.296484+00:00",
+          "ok": true,
+          "elapsed_ms": 28,
+          "content_quality": 0.3,
+          "score": 96.49,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 3,
+          "adult": true
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376646+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.296484+00:00"
     },
     "https://raw.githubusercontent.com/mcp2016/TVBox/848272f1eaf98a3e10042681919c2ad2fa92daea/pj.json": {
       "name": "mcp2016",
@@ -56197,11 +56450,22 @@
           "http_status": 200,
           "valid_item_count": 57,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.296452+00:00",
+          "ok": true,
+          "elapsed_ms": 28,
+          "content_quality": 1.0,
+          "score": 99.99,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 57,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.377017+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.296452+00:00"
     },
     "https://raw.githubusercontent.com/wlcmc1972/tvbox/15df8ab0379d8a2ee58c4b86a957e36e2f796337/t1.json": {
       "name": "wlcmc1972",
@@ -57252,11 +57516,22 @@
           "http_status": 200,
           "valid_item_count": 151,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297606+00:00",
+          "ok": true,
+          "elapsed_ms": 58,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 151,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.377975+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297606+00:00"
     },
     "https://raw.githubusercontent.com/myhomebox/tv/c5142631f61c4e649bc615f5625066783ef38883/yt.json": {
       "name": "myhomebox",
@@ -58175,11 +58450,33 @@
           "http_status": 200,
           "valid_item_count": 15,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:35.185873+00:00",
+          "ok": true,
+          "elapsed_ms": 7,
+          "content_quality": 1.0,
+          "score": 100.0,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 15,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.292962+00:00",
+          "ok": true,
+          "elapsed_ms": 57,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 15,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379481+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.292962+00:00"
     },
     "https://raw.githubusercontent.com/XZBTV/2021/e5e186f5e5846a327a039a2c4409d1e3ad60a5be/CAT.json": {
       "name": "XZBTV",
@@ -59097,11 +59394,22 @@
           "http_status": 200,
           "valid_item_count": 146,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.293020+00:00",
+          "ok": true,
+          "elapsed_ms": 28,
+          "content_quality": 1.0,
+          "score": 99.99,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 146,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376974+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.293020+00:00"
     },
     "https://raw.githubusercontent.com/jak0099/dr/f2aa3691d11a6e198714fe14d445341576cba193/dr2.json": {
       "name": "jak0099",
@@ -60130,11 +60438,22 @@
           "http_status": 200,
           "valid_item_count": 554,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.293107+00:00",
+          "ok": true,
+          "elapsed_ms": 32,
+          "content_quality": 1.0,
+          "score": 99.98,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 554,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379375+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.293107+00:00"
     },
     "https://raw.githubusercontent.com/yoyo82520/huaiptv/3f2dd11c22bdfb87f9f96e4e808894ff77c29c7e/mao.json": {
       "name": "yoyo82520",
@@ -61129,11 +61448,22 @@
           "http_status": 200,
           "valid_item_count": 60,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297585+00:00",
+          "ok": true,
+          "elapsed_ms": 59,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 60,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.376906+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297585+00:00"
     },
     "https://raw.githubusercontent.com/CatVodTV/CatTV.github.io/337cd299e699ca0d49b7bf35e29b8b38068572d5/mj.json": {
       "name": "catvod-mj",
@@ -62184,11 +62514,22 @@
           "http_status": 200,
           "valid_item_count": 45,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.302889+00:00",
+          "ok": true,
+          "elapsed_ms": 56,
+          "content_quality": 1.0,
+          "score": 99.97,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 45,
+          "adult": false
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379432+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.302889+00:00"
     },
     "https://raw.githubusercontent.com/qirenzhidao/tvbox18/86e1e39338ae41fcbceb9d0d3896a7618ced6cd6/tv.json": {
       "name": "tvbox18",
@@ -63096,11 +63437,33 @@
           "http_status": 200,
           "valid_item_count": 20,
           "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:46:35.259319+00:00",
+          "ok": true,
+          "elapsed_ms": 85,
+          "content_quality": 1.0,
+          "score": 99.96,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 20,
+          "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.288632+00:00",
+          "ok": true,
+          "elapsed_ms": 7,
+          "content_quality": 1.0,
+          "score": 100.0,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 20,
+          "adult": true
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.382111+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.288632+00:00"
     },
     "https://raw.githubusercontent.com/skyyaman/skyyaman.github.io/4ae60a8a2ccfe0444dea962d5ddb2f326fc640ed/s18.json": {
       "name": "skyyaman18",
@@ -63975,11 +64338,22 @@
           "http_status": 200,
           "valid_item_count": 15,
           "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:47:33.297399+00:00",
+          "ok": true,
+          "elapsed_ms": 73,
+          "content_quality": 1.0,
+          "score": 99.96,
+          "label": "快",
+          "http_status": 200,
+          "valid_item_count": 15,
+          "adult": true
         }
       ],
       "consecutive_failures": 0,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:16.379644+00:00"
+      "last_checked_at": "2026-12-30T20:47:33.297399+00:00"
     },
     "https://www.libvio.pro$$$null": {
       "name": "www.libvio.pro$$$null",
@@ -94868,11 +95242,33 @@
           "http_status": 200,
           "valid_item_count": 0,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:46:37.284921+00:00",
+          "ok": false,
+          "elapsed_ms": 1004,
+          "content_quality": 0.0,
+          "score": 3.62,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:35.272077+00:00",
+          "ok": false,
+          "elapsed_ms": 1006,
+          "content_quality": 0.0,
+          "score": 3.62,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": false
         }
       ],
-      "consecutive_failures": 2,
+      "consecutive_failures": 4,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:18.365683+00:00"
+      "last_checked_at": "2026-12-30T20:47:35.272077+00:00"
     },
     "https://img2024.cnblogs.com/blog/35695/202612/35695-20261228230425453-2003102544.webp": {
       "name": "img2024.cnblogs.com",
@@ -94900,11 +95296,33 @@
           "http_status": 200,
           "valid_item_count": 0,
           "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:46:36.701067+00:00",
+          "ok": false,
+          "elapsed_ms": 280,
+          "content_quality": 0.0,
+          "score": 3.72,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": true
+        },
+        {
+          "checked_at": "2026-12-30T20:47:34.910538+00:00",
+          "ok": false,
+          "elapsed_ms": 349,
+          "content_quality": 0.0,
+          "score": 3.71,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": true
         }
       ],
-      "consecutive_failures": 2,
+      "consecutive_failures": 4,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:17.692973+00:00"
+      "last_checked_at": "2026-12-30T20:47:34.910538+00:00"
     },
     "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&amp;utm_campaign=null&amp;utm_content=doutui_hw_jm_bky_yr1mer&amp;utm_source=bokeyuan": {
       "name": "jimeng.jianying.com",
@@ -94921,11 +95339,22 @@
           "http_status": 200,
           "valid_item_count": 0,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:35.732432+00:00",
+          "ok": false,
+          "elapsed_ms": 1006,
+          "content_quality": 0.0,
+          "score": 3.62,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": false
         }
       ],
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:19.383530+00:00"
+      "last_checked_at": "2026-12-30T20:47:35.732432+00:00"
     },
     "https://jimeng.jianying.com/ai-tool/home/?utm_medium=aitools&utm_campaign=null&utm_content=doutui_hw_jm_bky_yr1mer&utm_source=bokeyuan": {
       "name": "jimeng.jianying.com",
@@ -94942,52 +95371,25 @@
           "http_status": 200,
           "valid_item_count": 0,
           "adult": false
+        },
+        {
+          "checked_at": "2026-12-30T20:47:35.870112+00:00",
+          "ok": false,
+          "elapsed_ms": 1137,
+          "content_quality": 0.0,
+          "score": 3.61,
+          "label": "离线",
+          "http_status": 200,
+          "valid_item_count": 0,
+          "adult": false
         }
       ],
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "sleeping": false,
-      "last_checked_at": "2026-12-29T09:34:18.639535+00:00"
+      "last_checked_at": "2026-12-30T20:47:35.870112+00:00"
     }
   },
   "runs": [
-    {
-      "generated_at": "2026-09-09T07:23:52.460523+00:00",
-      "total": 52,
-      "online": 9,
-      "offline": 43,
-      "online_rate": 0.1731,
-      "average_score": 17.99,
-      "artifacts": {
-        "tvbox": "output/tvbox.json",
-        "warehouse": "output/warehouse.json",
-        "adult_warehouse": "output/adult-warehouse.json",
-        "all_lines": "output/all-lines.json",
-        "m3u": "output/live.m3u",
-        "adult_m3u": "output/adult-live.m3u",
-        "summary": "output/summary.json",
-        "selected": "9",
-        "adult_selected": "0"
-      }
-    },
-    {
-      "generated_at": "2026-09-09T07:25:19.406609+00:00",
-      "total": 72,
-      "online": 26,
-      "offline": 46,
-      "online_rate": 0.3611,
-      "average_score": 36.43,
-      "artifacts": {
-        "tvbox": "output/tvbox.json",
-        "warehouse": "output/warehouse.json",
-        "adult_warehouse": "output/adult-warehouse.json",
-        "all_lines": "output/all-lines.json",
-        "m3u": "output/live.m3u",
-        "adult_m3u": "output/adult-live.m3u",
-        "summary": "output/summary.json",
-        "selected": "23",
-        "adult_selected": "3"
-      }
-    },
     {
       "generated_at": "2026-09-11T07:16:58.104942+00:00",
       "total": 11,
@@ -96648,6 +97050,44 @@
       "offline": 5,
       "online_rate": 0.8333,
       "average_score": 82.77,
+      "artifacts": {
+        "tvbox": "output/tvbox.json",
+        "warehouse": "output/warehouse.json",
+        "adult_warehouse": "output/adult-warehouse.json",
+        "all_lines": "output/all-lines.json",
+        "m3u": "output/live.m3u",
+        "adult_m3u": "output/adult-live.m3u",
+        "summary": "output/summary.json",
+        "selected": "22",
+        "adult_selected": "3"
+      }
+    },
+    {
+      "generated_at": "2026-12-30T20:46:37.286661+00:00",
+      "total": 10,
+      "online": 8,
+      "offline": 2,
+      "online_rate": 0.8,
+      "average_score": 80.08,
+      "artifacts": {
+        "tvbox": "output/tvbox.json",
+        "warehouse": "output/warehouse.json",
+        "adult_warehouse": "output/adult-warehouse.json",
+        "all_lines": "output/all-lines.json",
+        "m3u": "output/live.m3u",
+        "adult_m3u": "output/adult-live.m3u",
+        "summary": "output/summary.json",
+        "selected": "7",
+        "adult_selected": "1"
+      }
+    },
+    {
+      "generated_at": "2026-12-30T20:47:35.873707+00:00",
+      "total": 30,
+      "online": 25,
+      "offline": 5,
+      "online_rate": 0.8333,
+      "average_score": 83.15,
       "artifacts": {
         "tvbox": "output/tvbox.json",
         "warehouse": "output/warehouse.json",
